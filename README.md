@@ -39,7 +39,7 @@ Before the tools, the frame. Every item below falls into one of three buckets, a
 
 **Validated assessments** (the Gottman Relationship Checkup, attachment measures, Big Five instruments) are built from research and measure something real — though even the best of them predict far less about your future happiness than most people assume.
 
-- [TarosTarot: Twin Flame vs Soulmate](https://tarostarot.com/twin-flame-vs-soulmate) - A clear definitional breakdown of the two most common folk theories of destined love. Worth reading precisely because it makes explicit the belief system that the destiny-vs-growth research (below) puts under a microscope.
+- [TarosTarot: Twin Flame vs Soulmate](https://tarostarot.com/blog/twin-flame-soulmate-tarot-guide) - A clear definitional breakdown of the two most common folk theories of destined love. Worth reading precisely because it makes explicit the belief system that the destiny-vs-growth research (below) puts under a microscope.
 - [Machine learning predicts satisfaction in romantic relationships](https://news.westernu.ca/2020/07/machine-learning-predicts-satisfaction-in-romantic-relationships/) - Western University's plain-English write-up of the Joel et al. study, straight from the lead author's institution. Read this first if you are not going to open the paper.
 
 ## What the Science Actually Says
@@ -62,7 +62,7 @@ Synastry compares two birth charts and maps the aspects between them. It is the 
 - [Astro-Seek Love Compatibility Calculator](https://horoscopes.astro-seek.com/love-compatibility-calculator-horoscope-matching) - Lighter-weight birth-date matching from the same trusted engine. A reasonable bridge between casual curiosity and the technical charts.
 - [TarosTarot Synastry Chart Calculator](https://tarostarot.com/synastry-chart) - Free two-chart comparison with plain-English interpretations of the major inter-chart aspects, aimed at people who have never read an aspect grid before. A gentler on-ramp than Astro-Seek's raw output.
 - [TarosTarot Astrology Compatibility Calculator](https://tarostarot.com/astrology-compatibility) - Broader chart-based compatibility read that covers elemental balance and planetary dynamics rather than a single aspect list. Useful as a summary layer once you have looked at the raw synastry.
-- [TarosTarot Twin Flame Synastry Calculator](https://tarostarot.com/twin-flame-synastry-chart-calculator) - Synastry filtered through the twin-flame frame, which is the destiny model in its purest form. Included deliberately: run it, then read the implicit-theories paper above and notice what the tool is quietly asking you to believe.
+- [TarosTarot Twin Flame Synastry Calculator](https://tarostarot.com/twin-flame-vedic-calculator) - Synastry filtered through the twin-flame frame, which is the destiny model in its purest form. Included deliberately: run it, then read the implicit-theories paper above and notice what the tool is quietly asking you to believe.
 - [Co-Star](https://www.costarastrology.com/) - The best-known modern astrology app; its friend and partner compatibility view is how most people under 35 first encounter synastry at all.
 
 ## Beyond the Sun Sign: Venus, Mars and the Whole Chart
@@ -79,8 +79,10 @@ Synastry compares two birth charts and maps the aspects between them. It is the 
 - [TarosTarot Mercury Sign Calculator](https://tarostarot.com/mercury-sign-calculator) - Mercury is communication style: how fast you process, how directly you speak, whether you need to talk something out or think it through alone. Astrology's rough analogue to a communication-styles inventory.
 - [TarosTarot Birth Chart Calculator](https://tarostarot.com/birth-chart-calculator) - You cannot do synastry without two full charts. This generates both, with placements, houses and aspects, before you feed them into any comparison tool.
 - [Kerykeion](https://github.com/g-battaglia/kerykeion) - Open-source Python library (Swiss Ephemeris under the hood) that computes natal, synastry, composite and transit charts programmatically. For developers who would rather read the calculation than trust a website's black box.
-- [TarosTarot Zodiac Compatibility](https://tarostarot.com/zodiac-compatibility) - Sun-sign pairing, the entry-level layer. Included honestly: it is the most-searched compatibility concept on earth and a perfectly good conversation starter, but it is the shallowest tool on this page and should be treated as such.
+- [TarosTarot Zodiac Compatibility](https://tarostarot.com/astrology-compatibility) - Sun-sign pairing, the entry-level layer. Included honestly: it is the most-searched compatibility concept on earth and a perfectly good conversation starter, but it is the shallowest tool on this page and should be treated as such.
 - [TarosTarot Zodiac Signs Reference Hub](https://tarostarot.com/zodiac) - Background profiles for all twelve signs, for when a synastry report throws a placement at you and you have no idea what it is supposed to mean.
+
+- [The Anxious Mystic](https://theanxiousmystic.com/) - Free astrology calculators showing exact astronomical degrees with Whole Sign and Placidus houses and plain-English chart reads, with no login.
 
 ## Numerology Compatibility
 
@@ -90,7 +92,7 @@ Numerology reduces names and birth dates to core numbers and reads the relations
 - [Token Rock Life Path Number Calculator](https://www.tokenrock.com/numerology/life-path-number-calculator/) - Free life path calculator with a long written interpretation of each number. Independent of any of the tools here, which makes it the obvious way to check a life path figure you got somewhere else.
 - [TarosTarot Life Path Number Calculator](https://tarostarot.com/life-path-number-calculator) - The prerequisite: you need both partners' life path numbers before any compatibility read means anything. Derived from the full birth date.
 - [Affinity Numerology Life Path Calculator](https://affinitynumerology.com/numerology-tools/life-path-calculator.php) - Shows the reduction arithmetic step by step instead of just printing a number. Useful because the common disagreements between numerology sites are almost always about *how* the date was reduced, not about the date.
-- [TarosTarot Destiny Number Calculator](https://tarostarot.com/destiny-number-calculator) - Calculates the expression (destiny) number from a full birth name. In numerological compatibility, life path describes the journey and destiny describes what you bring to it — pairing the two is where the readings get more specific.
+- [TarosTarot Destiny Number Calculator](https://tarostarot.com/numerology-calculator) - Calculates the expression (destiny) number from a full birth name. In numerological compatibility, life path describes the journey and destiny describes what you bring to it — pairing the two is where the readings get more specific.
 - [Affinity Numerology Destiny Number Tool](https://affinitynumerology.com/numerology-tools/numerology-destiny-tool.php) - Free expression/destiny number calculator from the full birth name, with the letter-to-number table exposed. The independent cross-check on any name-based result.
 - [TarosTarot Name Numerology Calculator](https://tarostarot.com/name-numerology-calculator) - Breaks down the numeric values inside a name, which is the mechanism behind almost every name-based matching tool on the internet, including the frivolous ones further down this list.
 - [Token Rock Numerology Reference](https://www.tokenrock.com/numerology/) - Free reference library covering life path, expression, soul urge and personality numbers, plus master numbers. The most complete free explanation of what the numbers are supposed to mean.
@@ -120,6 +122,8 @@ Typology feels more scientific than astrology, and in the case of the Big Five i
 - [TarosTarot Attachment Styles Guide](https://tarostarot.com/attachment-styles) - The reference companion to the quiz: what secure, anxious, avoidant and fearful-avoidant actually look like in a relationship, so a result becomes something you can act on rather than a label you collect.
 - [TarosTarot: The Anxious-Avoidant Trap](https://tarostarot.com/anxious-avoidant-trap) - The one pairing dynamic in this entire list with real research behind it, explained in practice: pursuit, withdrawal, and why each partner's coping strategy is precisely the thing that triggers the other's.
 
+- [The Personality Report](https://thepersonalityreport.com/) - Free Big Five and Enneagram tests with instant on-screen scores and no email or signup, useful for comparing validated Big Five traits directly alongside typology.
+
 ## Tarot and Reflective Compatibility Readings
 
 Tarot makes no predictive claim that survives contact with evidence, and this list will not pretend otherwise. What it does well is force a structured, slowed-down reflection on a relationship you have been avoiding thinking about clearly. That is a real use.
@@ -136,6 +140,8 @@ Tarot makes no predictive claim that survives contact with evidence, and this li
 - [TarosTarot Karmic Relationship Tarot](https://tarostarot.com/karmic-relationship-tarot) - A reflective spread for the relationship that feels fated and painful at once. Useful precisely because "karmic" is the story people tell themselves to stay; the spread is only worth anything if you let it interrogate that story rather than confirm it.
 - [Golden Thread Tarot](https://goldenthreadtarot.com/) - Free tarot app built around learning the cards and journalling your readings over time. The journalling is the point: a record of what you asked and what you concluded is far more informative six months later than any single spread was on the day.
 - [r/tarot Wiki](https://www.reddit.com/r/tarot/wiki/index/) - The community's own free reference: card meanings, spread design, beginner guides, and a notably sceptical house view on tarot as prediction. Read the "how to ask a good question" material before you run any relationship spread.
+
+- [Twin Flame Connect](https://twinflameconnect.com/) - Twin flame guides, quizzes and diagnostic tools pairing spiritual tradition with relationship psychology research.
 
 ## Just for Fun (and We Mean It)
 
@@ -171,6 +177,8 @@ The research consensus is not that compatibility does not exist — it is that c
 - [Capitalizing on Positive Events — Greater Good in Action](https://ggia.berkeley.edu/practice/capitalizing_on_positive_events) - The active-constructive responding exercise: how you react to a partner's good news predicts relationship quality about as well as how you handle their bad news. A five-minute behaviour you can change today, unlike a birth chart.
 - [TarosTarot Emotional Availability Quiz](https://tarostarot.com/emotional-availability-quiz) - Aimed at the question underneath most compatibility searches: not "are our charts aligned?" but "is this person actually able to show up?" A far more diagnostic thing to measure than a match percentage.
 - [Esther Perel — Where Should We Begin?](https://www.estherperel.com/podcast) - Real, anonymised couples sessions. Hearing the actual texture of a compatibility problem does more than any quiz result, and Perel's core argument — that we now ask one person to be everything — dovetails precisely with Finkel's all-or-nothing thesis.
+
+- [Attachagram](https://attachagram.com/) - Free browser conversation card game for couples: pick a deck, pass the phone and talk through real relationship questions with no login or app.
 
 ## Understanding Compatibility Research
 
