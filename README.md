@@ -123,6 +123,7 @@ Typology feels more scientific than astrology, and in the case of the Big Five i
 - [TarosTarot: The Anxious-Avoidant Trap](https://tarostarot.com/anxious-avoidant-trap) - The one pairing dynamic in this entire list with real research behind it, explained in practice: pursuit, withdrawal, and why each partner's coping strategy is precisely the thing that triggers the other's.
 
 - [The Personality Report](https://thepersonalityreport.com/) - Free Big Five and Enneagram tests with instant on-screen scores and no email or signup, useful for comparing validated Big Five traits directly alongside typology.
+- [Typeza](https://typeza.ai/compatibility-test) - Free socionics test that two people take separately; with free accounts they see which of the 16 relationship types they have. The result describes typical patterns according to socionics theory, not how a real relationship will go. A longer write-up about the two people is paid.
 
 ## Tarot and Reflective Compatibility Readings
 
